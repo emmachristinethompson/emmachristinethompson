@@ -1,6 +1,4 @@
-## Hi there 👋
-
-# Hi, I'm Emma 👋
+## Hi, I'm Emma 👋
 
 I'm an analytical problem-solver with 6+ years of experience using data to drive decision-making, strategy, and performance improvement.
 
